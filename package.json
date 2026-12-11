@@ -1,21 +1,37 @@
 {
-  "name": "mcp-server",
-  "version": "1.0.0",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "name": "resume-mcp-server",
+  "version": "2.0.0",
+  "description": "A resume assistant served as a Model Context Protocol (MCP) server, with a small REST API for the web front end.",
+  "main": "server.js",
+  "bin": {
+    "resume-mcp-server": "mcp-stdio.js"
   },
-  "keywords": [],
+  "scripts": {
+    "start": "node server.js",
+    "mcp:stdio": "node mcp-stdio.js",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "engines": {
+    "node": ">=20.16.0 <21 || >=22.3.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "openai",
+    "resume",
+    "express"
+  ],
   "author": "",
   "license": "ISC",
-  "description": "",
   "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.1",
     "cors": "^2.8.5",
     "dotenv": "^17.2.1",
     "express": "^5.1.0",
     "multer": "^2.0.2",
     "nodemailer": "^7.0.5",
     "openai": "^5.11.0",
-    "pdf-parse": "^1.1.1"
+    "pdf-parse": "^2.4.5",
+    "zod": "^3.25.76"
   }
 }
