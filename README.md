@@ -137,7 +137,3 @@ All settings are environment variables; see [`.env.example`](.env.example) for e
 - The quote check proves the quotes exist in the resume, not that the answer reads them correctly. An evaluation set of questions with known answers would measure that.
 - Scanned PDFs have no text layer and need OCR first.
 - Streaming answers and per-user resume stores are not built yet.
-
-## History
-
-Version 1 was an Express API around OpenAI with resume upload, questions and email. Version 2 rebuilt it as a real MCP server on the official SDK. It added stdio and Streamable HTTP transports, a resource and a prompt, checked answers, email safety, a newer PDF parser and tests.
