@@ -1,0 +1,58 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 999 >>
+stream
+BT
+/F1 11 Tf
+15 TL
+50 790 Td
+(Jordan Reyes) Tj
+T* (Full-Stack Developer, Cebu, Philippines) Tj
+T* (jordan.reyes@example.com) Tj
+T* () Tj
+T* (Summary) Tj
+T* (Full-stack developer with 6 years of experience building web and mobile apps with TypeScript, React, Node.js and Flutter.) Tj
+T* () Tj
+T* (Experience) Tj
+T* (Senior Developer, Harbor Logistics \(2022 - present\)) Tj
+T* (- Led the rebuild of the customer portal in Next.js, cutting page load time by 40%.) Tj
+T* (- Built an AI triage tool with the OpenAI API that sorts 1,200 support emails a week.) Tj
+T* (- Mentored 3 junior developers and ran weekly code reviews.) Tj
+T* () Tj
+T* (Mobile Developer, Island Apps \(2019 - 2022\)) Tj
+T* (- Shipped 4 Flutter apps to the App Store and Google Play.) Tj
+T* (- Set up CI/CD with GitHub Actions for all mobile projects.) Tj
+T* () Tj
+T* (Skills) Tj
+T* (TypeScript, React, Next.js, Node.js, Express, Flutter, PostgreSQL, AWS, Docker) Tj
+T* () Tj
+T* (Education) Tj
+T* (BS Computer Science, 2019) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001291 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1361
+%%EOF

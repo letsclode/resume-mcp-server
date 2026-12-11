@@ -1,0 +1,22 @@
+Jordan Reyes
+Full-Stack Developer, Cebu, Philippines
+jordan.reyes@example.com
+
+Summary
+Full-stack developer with 6 years of experience building web and mobile apps with TypeScript, React, Node.js and Flutter.
+
+Experience
+Senior Developer, Harbor Logistics (2022 - present)
+- Led the rebuild of the customer portal in Next.js, cutting page load time by 40%.
+- Built an AI triage tool with the OpenAI API that sorts 1,200 support emails a week.
+- Mentored 3 junior developers and ran weekly code reviews.
+
+Mobile Developer, Island Apps (2019 - 2022)
+- Shipped 4 Flutter apps to the App Store and Google Play.
+- Set up CI/CD with GitHub Actions for all mobile projects.
+
+Skills
+TypeScript, React, Next.js, Node.js, Express, Flutter, PostgreSQL, AWS, Docker
+
+Education
+BS Computer Science, 2019

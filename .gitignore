@@ -1,8 +1,13 @@
 # Node dependencies
 node_modules/
 
-# Environment variables
+# Environment variables (.env.example is committed; it holds no secrets)
 .env
+.env.*
+!.env.example
 
 # Logs
 *.log
+
+# macOS
+.DS_Store
